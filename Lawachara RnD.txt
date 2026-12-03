@@ -1,0 +1,85 @@
+Micro-meteorological Condition
+
+Temperature:
+The temperature at reserved forest of Lawachara National Park is characterized by a moderate and highly stable microclimate. The surface temperatures remained relatively cool and steady. Temperature remains between 28.4°C and 30.3°C most of the time. This is for its mixed evergreen forest. That acts as a natural thermal insulator. By blocking direct solar radiation and promoting high rates of cooling evapotranspiration process, the forest prevents extreme heat buildup. That results in a significantly cooler and more insulated environment compared to the bare, heavily modified landscapes found elsewhere in the Sylhet region.
+
+Humidity:
+Lawachara National Park stays incredibly humid—relative humidity sits between 74.8% and 81.9% at every spot researchers check. That’s not just a quirk; the park’s thick, layered forest canopy holds onto moisture, making it hard for sunlight to dry things out. The trees and plants keep releasing water vapor into the air, so humidity rarely drops. This moisture-loaded, sheltered atmosphere is central to the park’s tropical ecosystem, providing the conditions its rich variety of species need to thrive.
+
+Atmospheric Pressure:
+Atmospheric pressure in Lawachara National Park barely shifted between sampling points. The pressure was between 1003.0 and 1005.8 hPa. During the study the weather was calm. The thick forest works like a barrier, blocking out strong winds. That’s clear from the zero wind speed recorded. This natural shield keeps pressure changes minimal, helping the park maintain an impressively steady microclimate.
+
+Wind Speed and Direction:
+At Lawachara National Park, the wind didn’t budge—not even a whisper at any of the three sampling spots. Wind direction was impossible to measure. Dense blanket of trees form a wall. That blocks wind before it comes close to touching the ground. This brakes on any air movement, which keeps the atmospheric pressure steady and locks in moisture near the ground. A calm, insulated patch of forest that feels almost untouched by what’s stirring outside.
+
+Overall Weather Condition:
+Lawachara National Park feels calm and wrapped in humidity—almost like its own little world. Temperatures hover around a warm 29°C, but what really stands out is the humidity, which climbs up to nearly 82%. It’s thick, lush air. There’s no wind on the ground at all, and the atmospheric pressure stays steady, making the whole place feel quiet, almost insulated from the outside. All of this traces back to the dense evergreen canopy overhead. It holds in moisture, keeps out strong breezes, and regulates temperature, shaping a microclimate that’s both unique and thoroughly sheltered—a true sanctuary for the park’s plants and animals.
+
+
+
+Air Quality
+
+Particulate Matter (PM 2.5 and PM 10):
+Particulate matter levels at Lawachara National Park stay impressively low. PM 2.5 values barely shift, sitting between 5.30 and 7.30 µg/m³ at the different sampling spots. The larger particles, measured as PM 5 in this area, don’t go above 7.67 µg/m³—most readings hover just above 5.70 µg/m³. With numbers like these, it’s clear there’s hardly any dust, soot, or human-made aerosols floating around. The forest’s dense, layered canopy works almost like a living filter. All those overlapping leaves catch and hold particles out of the air, keeping pollution from seeping in from beyond the park.
+
+Overall Air Quality:
+Lawachara National Park has remarkably clean air. With hardly any particulate matter and no industry or mining nearby, pollution just isn’t a problem here. The thick evergreen canopy does a lot of the work—blocking dust and acting as a natural air filter. Thanks to this, the park gives its plants and animals a rare chance to thrive in pure, undisturbed air. For the region’s wildlife, it’s a real sanctuary.
+
+
+
+Water Quality
+
+Total Dissolved Solids (TDS):
+Lawachara National Park’s streams are impressively pure. In the sample water of here the Total Dissolved Solids (TDS) remains between 19.34 and 20.70 mg/L. This is far below the standards. For reference, the World Health Organization rates anything under 300 mg/L as excellent for drinking. If it is less than 100 mg/L, that’s practically untouched, barely any minerals at all. Lawachara’s readings go even lower. This isn’t just a number on a lab report—it means the water slips through the forest with hardly any dissolved salts, sediment, or heavy minerals. The roots and leaf litter do their job, trapping runoff and stopping minerals from leaching into the streams. It is a glimpse of a hydrological system that’s still intact, still working as it should.
+
+Water Salinity:
+Water salinity at Lawachara National Park is surprisingly low—between 24.40 mg/L and 26.60 mg/L at all three sampling sites. That’s way below the 500 mg/L mark set by the World Health Organization for excellent quality freshwater. So, these streams really are pure freshwater. No traces of farm chemicals, industrial waste, or salt from the rocks. It shows the park has a nearly untouched, rain-fed water system, with the forest’s soil quietly filtering everything before it reaches the streams.
+
+Water pH:
+Water in Lawachara National Park is a bit on the acidic side. Measurements at three spots show pH levels between 5.58 and 6.03. That’s lower than what the World Health Organization recommends for drinking water—6.5 to 8.5 is their sweet spot. But, that’s not surprising out here. Forests like this have tons of leaf litter breaking down, which releases natural acids like humic and fulvic acids into the soil and streams. That’s why the water’s pH drops. So, even though it doesn’t quite fit the guidelines for drinking water, these slightly acidic conditions are normal—and perfectly healthy—for a forest like Lawachara.
+
+Electrical Conductivity (EC) of Water:
+Water at Lawachara National Park barely conducts electricity—its EC hovers between 33.60 and 42.66 µS/cm at all three spots where samples were taken. That’s way below the WHO’s “excellent” threshold of 400 µS/cm, which means this water barely has any dissolved salts at all.
+This low EC isn’t just a number—it matches up with really low levels of TDS and almost no salinity. Basically, these shaded forest streams are almost free of minerals, heavy metals, or chemical runoff from farms. It’s the kind of pure water in a place where rainfall feeds the streams and the forest floor is left untouched. The thick trees and tangled roots do a solid job filtering out anything from the soil before water ever trickles into the streams. So, the water hasn’t picked up much from the ground—about as clean and unspoiled as it gets.
+
+Overall Water Condition:
+Lawachara National Park’s water is about as clean as it almost untouched, really. The numbers tell the story. By World Health Organization standards, there are barely any dissolved minerals or salts floating around. Total Dissolved Solids are under 21 mg/L, salinity sits below 27 mg/L, and electrical conductivity doesn’t even hit 43 µS/cm. All of these are way below what’s considered safe, making it clear there’s nothing nasty—no pollution, no heavy metals, and no runoff from farms.
+Now, the pH runs a little low (between 5.58 and 6.03), which is just below the WHO’s sweet spot for drinking water. But that’s not a sign of anything bad. It’s just nature doing its thing. The slightly acidic water comes from humic and fulvic acids leaching out of all the decaying leaves and organic stuff blanketing the forest floor. In the end, Lawachara’s streams are pure, rain-fed, and filtered constantly by the thick forest soils. It’s one of those rare places where the water really does live up to the “pristine” label.
+
+
+
+Soil Condition
+
+Soil pH and Moisture:
+Soil pH at Lawachara National Park shows a lot of variation—it ranges from 5.30 to 6.67 depending on where you measure. Most environmental scientists and agricultural professionals consider soil pH between 6.0 and 7.5 ideal. But a reading like 5.3 isn’t odd or challenging for a dense tropical forest. It simply means the soil is moderately acidic, which is perfectly usual—and even good—in conditions like these.
+
+Leaves keep dropping in those thick forests, and honestly, it’s a bigger deal than most people realize. As the leaves break down, they turn into things like humic compounds and fulvic acids. These acids seep into the ground and steadily boost the soil’s acidity. That little change flips the whole environment, creating just the right setup for evergreen and semi-evergreen forests—rich, acidic dirt full of organic matter and a steady stream of nutrients.
+
+Soil moisture in Lawachara is seriously high—anywhere from 28% to almost 47%. That’s a lot of water, even for a tropical forest. For loamy or fertile ground, having anywhere between 20% and 50% is pretty much perfect for plants. Lawachara’s soils stay this juicy for a couple of reasons. First, the dense canopy up above blocks a lot of direct sunlight, so the ground doesn’t dry out as fast as it would in an open area. Then there’s the thick layer of fallen leaves breaking down on the forest floor, which works like natural mulch. It locks in moisture right where plants need it most—around their roots. Thanks to all this, the forest stays green and alive all through the year.
+
+Soil Electrical Conductivity (EC):
+The soil in Lawachara National Park showed a huge range of electrical conductivity, from just 35.33 µS/cm up to 202.67 µS/cm at the three sampling spots. That’s way below the 2,000 µS/cm threshold, the cutoff for saline soils according to standard pedology and agriculture. So, it’s safe to say the ground here is totally non-saline, with no worrisome salt buildup.
+
+Actually, that’s exactly what evergreen and semi-evergreen forest plants need, since they really don’t handle salt stress well. The big difference in EC from spot to spot—dipping as low as 35 then jumping past 200—just tells how it varied and lively the forest floor is. It gets pockets loaded with organic matter breaking down, scattered leaf litter, and constant nutrient cycling. Microbes are busy, decomposing things and releasing ions at different rates, all of which leads to those changing EC numbers in the topsoil.
+
+Soil Texture:
+The soil in Lawachara National Park, it’s a patchwork. Using the ribbon length test, we saw some wild differences from spot to spot — so the clay content and plasticity really bounce around. One sample gave us a ribbon length of 0.0 mm, which means the soil couldn’t even stick together; that’s typical loamy sand, packed with leaf litter instead of clay minerals. At another point, it was 17.33 mm — more like a balanced loam, with enough clay for structure and decent drainage. Then, out of nowhere, 69.33 mm — a thick, sticky ribbon that screams “heavy clay” with strong water retention. The soil’s constantly shifting, thanks to changes in micro-topography, how the organic matter breaks down, and the geology beneath the surface. So, in just a few steps, moving from loose, crumbly, organic-rich topsoil to tough, dense clay patches. It’s chaotic, but that’s exactly what can be found in a natural, untouched forest floor.
+
+Overall Soil Condition:
+Lawachara National Park has soil that’s hard to beat—deep, fertile, and loaded with organic matter. This soil in this spot isn’t just good; it’s almost perfectly suited for a tropical evergreen forest. The soil’s rich, dark profile, hardly ever disturbed and always full of life. The pH level sits comfortably between 5.3 and 6.67, that is ideal for woodland growth. That’s mostly because leaves and other plant debris break down constantly, piling up as a thick, nutritious mulch. This decaying layer not only feeds the soil; it keeps the moisture locked in—between 28% and 47%—so the ground stays damp, despite sunny weather.
+
+One thing really stands out: the soil’s electrical conductivity is super low, hugging the range of 35 to 203 µS/cm. That means it’s free from salt and unwanted minerals. Plants absolutely thrive in these gentle conditions. And the texture of the soil—well, it changes fast. A few spots are soft and loamy, buzzing with organics, but some are clay-dense, holding onto water and providing root support. This variety helps keep nutrients moving and gives plants something solid to anchor to.
+
+Lawachara’s soil is almost the perfect setting for a wild, dense forest. The roots get plenty of air and water, the ground stays strong, and everything above flourishes. It’s a textbook example of nature working exactly as it should, fueling that tangled green world from below.
+
+
+
+
+Overall Environmental Condition:
+Lawachara National Park feels untouched—like a perfect snapshot of a tropical evergreen forest doing exactly what it’s supposed to do. The place is steady, healthy, and surprisingly undisturbed. For a model protected reserve, this forest fits the bill.
+
+The canopy overhead isn’t just for show, either. It does the heavy lifting for the whole ecosystem, keeping things in check. It acts like a thick blanket against heat and wind. The forest is calm, cool air—averaging around 29°C—even when it’s hot outside. There’s very little wind, and the humidity is very elevated, often hitting 82%. That thick green canopy isn’t just for show—it’s like nature’s own air purifier, filtering out dust and all those tiny particles so the air always feels crisp and clean.
+
+In Lawachara, everything stays in balance. Water and soil really suit the local plants. The streams flow crystal clear, carrying water that’s almost pure—practically free of minerals and salt. The numbers back it up: TDS stays under 21 mg/L, and electrical conductivity is below 43 µS/cm. The water and soil both tend toward the acidic side (water pH hovers around 5.6 to 6, soil pH lands between 5.3 and 6.7), which isn’t surprising when its about all the leaf litter constantly breaking down out there. This layer of decaying leaves does wonders: it holds onto water, keeping soil moist—at times reaching 47%—and creates rich, fertile ground varying from loose, organic loam to moist clay.
+
+Because it’s mostly been spared from over-harvesting and pollution that trouble other areas nearby, Lawachara still thrives. The ecosystem stays balanced, well-nourished, and wrapped in a kind of natural insulation, letting the park stay healthy and wild.

@@ -1,0 +1,82 @@
+Taxonomic Classification of Observed Species
+
+Sample 1: Musa acuminata (Wild Banana)
+Kingdom: Plantae
+Division: Tracheophyta
+Class: Liliopsida (Monocots)
+Order: Zingiberales
+Family: Musaceae
+Genus: Musa
+Species: Musa acuminata
+
+Sample 2: Melastoma malabathricum (Malabar Melastome)
+Kingdom: Plantae
+Division: Tracheophyta
+Class: Magnoliopsida (Dicotyledons)
+Order: Myrtales
+Family: Melastomataceae
+Genus: Melastoma
+Species: Melastoma malabathricum
+
+Sample 3: Trametes versicolor (Turkey Tail Fungus)
+Kingdom: Fungi
+Phylum: Basidiomycota
+Class: Agaricomycetes
+Order: Polyporales
+Family: Polyporaceae
+Genus: Trametes
+Species: Trametes versicolor
+
+Sample 4: Gmelina arborea (Gamhar)
+Kingdom: Plantae
+Division: Tracheophyta
+Class: Magnoliopsida
+Order: Lamiales
+Family: Lamiaceae (formerly Verbenaceae)
+Genus: Gmelina
+Species: Gmelina arborea
+
+Sample 5: Tectaria sp. (Pahari Fern)
+Kingdom: Plantae
+Division: Polypodiophyta (Ferns)
+Class: Polypodiopsida
+Order: Polypodiales
+Family: Tectariaceae
+Genus: Tectaria
+Species: Tectaria sp.
+
+Sample 6: Tectona grandis (Segun / Teak)
+Kingdom: Plantae
+Division: Tracheophyta
+Class: Magnoliopsida
+Order: Lamiales
+Family: Lamiaceae
+Genus: Tectona
+Species: Tectona grandis
+
+Sample 7: Dipterocarpus turbinatus (Garjan)
+Kingdom: Plantae
+Division: Tracheophyta
+Class: Magnoliopsida
+Order: Malvales
+Family: Dipterocarpaceae
+Genus: Dipterocarpus
+Species: Dipterocarpus turbinatus
+
+Sample 8: Phrynium pubinerve (Packing Leaf / Pitha Pata)
+Kingdom: Plantae
+Division: Tracheophyta
+Class: Liliopsida (Monocots)
+Order: Zingiberales
+Family: Marantaceae
+Genus: Phrynium
+Species: Phrynium pubinerve
+
+Sample 9: Amomum sp. (Wild Cardamom)
+Kingdom: Plantae
+Division: Tracheophyta
+Class: Liliopsida (Monocots)
+Order: Zingiberales
+Family: Zingiberaceae
+Genus: Amomum
+Species: Amomum sp.

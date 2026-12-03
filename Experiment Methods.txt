@@ -1,0 +1,27 @@
+Working Procedure of the GPS Receiver
+
+Collecting spatial data with the GPS receiver was a step-by-step process. First, I turned on the device and set it up in an open spot with a clear view of the sky so it could grab satellite signals without any trouble. I keep it still for a few minutes. And wait to lock onto at least 4 satellites. Then let the location data stable, so I’d get more accurate results. After over 120 seconds, I took the coordinates. After wrapping up data collection at a site, I made sure to shut the unit down properly.
+
+Working Procedure of the Portable Soil pH and Moisture Meter
+
+At first I had taken the soil pH and moisture reading, using a portable soil pH and moisture meter. Before starting, I properly cleared the soil surface and ensured no loose bits, rocks, or heavy organic stuff on the electrodes. so the readings would be corrected. I dipped the metal probe into the topsoil, going down about 5 cm to 10 cm, and made sure it stayed tight against the top soil. Then I waited for the display to steady, then logged the numbers. Then I let the probe sit for a moment to let the chemical reaction on the sensor even out. Then took down the pH and moisture (%) values. After finishing all these, I pulled off the probe out carefully and cleaned it dry to keep different samples from mixing.
+
+Working Procedure of the Portable Water Series Tester
+
+I used a portable series tester to measure pH, Electrical Conductivity (EC), Salinity, and Total Dissolved Solids (TDS) of sample water. First thing, I took off the protective cap and switched the device on. Then I dipped the sensor probe straight into the collected water sample until it hit the immersion line marked by the manufacturer. I gently stirred the tester in the water, making sure there weren’t any air bubbles stuck around the electrode, and waited for the digital display to settle down. Then I switched through each measurements like pH, EC, Salinity, and TDS by pressing button. Then I wrote down the stable readings. When I finished at each test, I cleaned the electrode with clean water, wiped it with tissue and put the protective cap back on.
+
+Working Procedure of the Portable Particulate Matter Counter
+
+I used a portable digital particulate matter counter to measure air quality. First, I turned it on and checked the battery to make sure it had enough charge. I set the device at about 1.2 to 1.5 meters above the ground—right at breathing height—so the readings would reflect what people actually breathe in. I let the sensors warm up for a bit. After that, I remained the device steady in an open area and made sure nothing blocked the air intake—not even my hands. Then I set time. At the moment the screen showed stable readings, I wrote down the PM concentrations for PM2.5 and PM10 in notebook. After I collected data for the location, I stopped measuring.
+
+Working Procedure of the Portable Soil Electrical Conductivity (EC) Meter
+
+To measure soil EC, I used a portable digital soil EC meter. I started by cleaning the soil surface. I turned the device on and pushed the sensor probe into the topsoil, about 5 to 10 centimeters deep. I made sure the electrodes had good contact with the soil. I held the device steady while the sensors adjusted. Then, I recorded the EC value in µS/cm and Temperature. After each reading, I took out the probe carefully and cleaned it with tissue.
+
+Working Procedure of the Portable Weather Station
+
+First, we picked an open spot—no trees, with wind readings or sunlight. We anchored the tripod really well and mounted the weather station on top. After that, we used the station’s bubble level and adjusted the tripod legs until it sat perfectly flat.
+
+Next, we checked every sensor—temperature, humidity, wind speed, wind direction, and atmospheric pressure—to make sure they were connected right and nothing blocked them. Then we powered everything on and waited a short while. I gave sensors time to adjust to the outside air. After that I started recording the weather data at set intervals, always noting the exact date and location.
+
+When we finished recording.

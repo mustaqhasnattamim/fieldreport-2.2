@@ -1,0 +1,66 @@
+Micro-meteorological Condition
+
+Temperature:
+Jaflong is noticeably warmer there’s no getting around it. During sampling, surface temperatures hovered between 34.13°C and 35.27°C, never really dropping. Unlike the woodland reserves, where the forest canopy acts like a shield, here the open land just soaks up sunlight all day. With nothing to block the sun, heat piles up fast, making the air heavy and the ground hotter. The result? Jaflong's microclimate feels harsher and far less forgiving than the cool, shaded spots found elsewhere in Sylhet.
+
+Humidity:
+Jaflong feels noticeably drier. The relative humidity drops to between 43% and 51%, depending on spot. With so much open land and sunlight blasting the area, any surface moisture disappears quickly. There’s no dense cover of trees or plants holding onto water and slowly releasing it into the air. The dryness isn’t subtle it’s clear that the lack of vegetation and full exposure to the sun alter the atmosphere entirely. The moment was a world apart from the thick, humid air of a shaded forest.
+
+Atmospheric Pressure:
+Atmospheric pressure at Jaflong barely budged during the study, staying between 1005.53 and 1008.20 hPa. Jaflong isn’t wrapped up like a thickly wooded forest instead, it faces the elements head-on, which usually means weather patterns can have more direct effects. Still, the pressure hardly changed, signaling that overall synoptic conditions stayed calm even in this open, unprotected setting.
+
+Wind Speed and Direction:
+In Jaflong, the air moving. Wind speeds ranged from 0.50 to 1.07 m/s, and the direction shifted between 75.30° and 173.33°. Without thick forests or tall tree lines to block it, the wind just rolls through the open land. That steady breeze makes the heat more bearable. The air never feels completely still it keeps the place lively and gives the landscape a constant, refreshing energy.
+
+Overall Weather Condition:
+Jaflong packs a punch   it’s hot, wide open, and wind sweeps through like a constant companion. The temperature hits 35.2°C, and the humidity sticks in the 40s, so the air feels dry. Sunlight dominates, with nothing around to provide shade. The breeze doesn’t let up, running up to 1.07 m/s, and stirs things just enough to keep the place from feeling oppressive. Pressure stays level, but everything here feels alive and exposed. This landscape bakes in the sun, a sharp break from the usual thick, humid forests that feel closed in and sheltered.
+
+
+Air Quality
+
+Particulate Matter (PM 2.5 and PM 10):
+Jaflong’s air is impressively clean. When measured PM 2.5 was really fine, hard-to-see stuff it barely even shows up, hanging around just 3.00 to 4.33 micrograms per cubic meter. Even the bigger particles, PM 10, don’t climb past 5.67 µg/m³. So heavy dust or haze was not hanging in the air. The steady wind helps a lot here; it sweeps through the open landscape, scattering any dust before it can settle or build up. This keeps the air fresh and remarkably clear.
+
+Overall Air Quality:
+Jaflong stands out for its incredibly clean air. Even though the area is open, there was not much particulate matter floating around it’s just not an issue here. The steady breezes play a big part, always moving and clearing the air before anything can settle. Because of this, the whole place feels fresh and invigorating, with air that really lives up to the highest standards.
+
+Water Quality
+
+Total Dissolved Solids (TDS):
+Jaflong’s water looks impressively clean. Total Dissolved Solids (TDS) levels sit between 39.96 and 115.20 mg/L. That’s great consideration the World Health Organization sets anything below 300 mg/L as excellent for drinking. Sure, it isn’t quite as pristine as some deep forest streams, but it’s close remarkably pure, barely any suspended sediment or heavy minerals. The local hydrology stays clear, hardly touched by dissolved contaminants.
+
+Water Salinity:
+At Jaflong, water salinity stays low right between 27.30 mg/L and 75.33 mg/L across all three sampling points. That’s nowhere near the World Health Organization’s limit of 500 mg/L for top-notch freshwater. These streams are genuinely fresh. Salt is not leaching out from rocks, or pollution seeping in from factories. The water looks clean, healthy, and naturally renewed.
+
+Water pH:
+Water at Jaflong strikes just the right balance. Tests put the pH between 7.36 and 7.45, well within the World Health Organization’s safe range for drinking 6.5 to 8.5. This isn’t like the acidic streams in dense forests; it’s slightly alkaline, which is typical for open rivers that pick up minerals from rocks and soil. That subtle alkalinity points to a well-balanced, healthy ecosystem exactly what fish and other local species need to thrive.
+
+Electrical Conductivity (EC) of Water:
+Water at Jaflong barely conducts electricity EC measurements range from 37.50 to 115.47 µS/cm in all locations. That’s well under the WHO’s “excellent” cutoff of 400 µS/cm, so there aren’t many dissolved inorganic salts. The low EC fits right in with the great TDS and salinity readings. In short, this isn’t water polluted with heavy metals or loaded with chemicals. It’s clean and only lightly mineralized, thanks to the way the local landscape naturally refreshes it.
+
+Overall Water Condition:
+Jaflong’s water really stands out it’s clean, healthy, and balanced. According to World Health Organization standards, this water ranks at the top. Total Dissolved Solids hover around 115 mg/L, salinity stays well under 76 mg/L, and electrical conductivity doesn’t go beyond 116 µS/cm. These numbers show there’s no heavy pollution or dangerous runoff messing things up. The pH impresses too, sitting comfortably between 7.36 and 7.45 right inside the optimal WHO range. That’s a shade alkaline, exactly expected from a vibrant river system. All in all, Jaflong’s water truly delivers: clean, clear, and beautifully balanced.
+
+Soil Condition
+
+Soil pH and Moisture:
+At Jaflong, soil pH swings from moderately acidic to almost neutral anywhere between 5.40 and 6.67, depending on the spot. That’s a sweet spot for most native plants; they thrive in this kind of soil. Moisture levels vary quite a bit, too, from as low as 23.33% up to 43.33%. Even when the sun beats down and the air feels bone-dry, the soil keeps a good amount of water. What’s happening beneath the surface matters here. The groundwater and those regular floods from the river recharge the soil, so the ground stays hydrated. Despite hot days and dry air, the soil keeps delivering what plants need.
+
+Soil Electrical Conductivity (EC):
+Jaflong’s soil has electrical conductivity between 18.67 and 169.00 µS/cm, way below the 2,000 µS/cm mark for saline soils. So, the salt levels aren’t a problem this ground is genuinely non-saline. Still, the changes in EC tell us there’s a lot happening underground. Nutrients keep moving, minerals shift around, and the soil stays lively and healthy.
+
+Soil Texture:
+Jaflong’s soil feels loose underfoot and water just slips right through it. In the ribbon length test, results stretched from 0.0 mm up to 23.67 mm. When the reading hits zero, soil was pure sand crumbly stuff that won’t hold together, which usually find along riverbanks and areas packed with fresh sediments. At the upper end, 23.67 mm signals a sandy loam or maybe a balanced loam, where there’s enough clay mixed in to hold a bit of water without turning into a heavy, sticky mess. There can be found thick clay patches here. Instead, the ground is a quick-draining blend of light loam and sand easy to work with, but holding onto water isn’t its strength.
+
+Overall Soil Condition:
+Jaflong’s soil tells a story shaped by the nearby rivers. It’s lively never stagnant and everything about it supports plants that call this place home. Check the pH: it floats between 5.40 and 6.67. That range sets up the local greenery for healthy growth. Even when the surface bakes in the sun, the soil hangs on to moisture usually somewhere from 23% to 43%. So, the ecosystem rarely dries out.
+
+On top of that, the soil barely conducts electricity under 169 µS/cm so there’s no salt stress troubling the plants. There wasn’t find thick, heavy clay. Instead, it’s all sand and loam light, crumbly, and quick to drain, unlike the waterlogged soils hidden deeper in the forests. These loose soils let roots stretch out and breathe, but they still keep enough water for plants to power through the hottest days. Jaflong’s landscape isn’t just beautiful, it’s built for life.
+
+
+Overall Environmental Condition:
+Jaflong doesn’t play it subtle it’s bold, hot, and startlingly clean. Unlike the dim coolness under a forest canopy, everything here sparkles under hard sunlight. The temperature soars above 34°C, and the air holds its dryness, sticking to humidity between 43% and 50%. Still, the wind doesn’t let things get uncomfortable. It flies through the open space, stirring everything up and keeping the air lively. These winds do more than just cool sweep dust and pollutants away. That’s why particulate matter stays low, so breathe is crisp, clear air without grit or haze.
+
+Water here is as pure as it gets. Test it and found pH between 7.36 and 7.45 the sweet spot set by the WHO for drinking. It’s soft and clean, carrying hardly any dissolved minerals (TDS less than 116 mg/L) and almost no salt. It is top-tier, alkaline freshwater, Jaflong delivers. The ground underfoot tells the same story. The soil isn’t salty, and even with the heat, it stays moist enough. It’s loose, sandy loam excellent for draining away rain, so nothing gets muddy or waterlogged.
+
+In the end, Jaflong’s ecosystem stands in stark contrast to closed forests. There’s no shade, but the environment thrives in its own way bathed in sun, swept by pure air, supported by pristine water and soil. It’s a landscape built for resilience, health, and life in the open.
